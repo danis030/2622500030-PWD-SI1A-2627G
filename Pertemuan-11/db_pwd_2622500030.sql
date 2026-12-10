@@ -34,7 +34,7 @@ CREATE TABLE `tbl_kontak_2622500030` (
   `semester` tinyint NOT NULL,
   `tanggal` date NOT NULL,
   `jenis_pesan` varchar(20) NOT NULL,
-  `minat` varchar(50) NOT NULL,
+   `minat` varchar(50) NOT NULL,
   `prodi` varchar(2) NOT NULL,
   `pesan` varchar(300) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=armscii8;
