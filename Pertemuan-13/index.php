@@ -402,8 +402,8 @@ $minatForm = $recordDitemukan
             </p>
 
             <img
-                src="foto-profil.jpg"
-                alt="Foto profil Atikah Lutfiah Ramadhani Rahman">
+                src="fotoi.png"
+                alt="Foto profil Danis Dwi Saputra">
         </section>
 
         <!-- TENTANG SAYA -->
