@@ -60,12 +60,12 @@ contactForms.forEach((contactForm) => {
         formFeedback.style.display = "form-feedback";
     }
 
-    if (nama.length < 3) || nama.length > 50) {
+    if (nama.length < 3 || nama.length > 50) {
         tampilKankesalahan(namaInput, "Nama harus antara 3 hingga 50 karakter.");
         return;
     }
 
-    if emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailPattern.test(email)) {
         tampilKankesalahan(emailInput, "Format email tidak valid.");
         return;
@@ -87,7 +87,7 @@ contactForms.forEach((contactForm) => {
     }
 
     if (!jenisPesan) {
-        tampilKankesalahan("pilih jenis pesan.");
+        tampilKankesalahan(jenisPesan, "pilih jenis pesan.");
         return;
     }
 
